@@ -1,16 +1,15 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
-// game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
-// modules, no library and no network request), and the program hands it in. It copies game/ and
-// screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. A starting point, not a winner: Block Dodger, a
-// plain 2D canvas game where a paddle dodges falling blocks and catches coins, with a title screen,
-// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
-// (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
-// in screenshots/ (the first by name is the cover) and run it.
+// Misteri Ruang Lab Fisika — game point-and-click untuk bounty make.fun.
+// Raka harus menemukan tiga alat praktikum yang hilang (amperemeter,
+// magnet batang, lensa cembung) sebelum bel berbunyi 90 detik lagi.
+// Gamenya tinggal di game/: satu adegan lab, tiga hotspot, satu baris
+// dialog, dan strip inventaris berisi dua benda — semuanya file statis
+// yang jalan offline di browser, tanpa request jaringan. Program ini
+// menyerahkan game/ dan screenshots/ ke /output dan menulis
+// /output/dossier.json, ringkasan yang dibaca juri.
 //
-// Serve it locally with `node serve.ts`, then open http://localhost:8080.
-// Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
-//   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+// Coba di mesin sendiri: `node serve.ts`, lalu buka http://localhost:8080.
+// Di luar container penilai, atur MAKEFUN_OUTPUT_DIR=out supaya dossier
+// ditulis ke out/ (bukan /output).
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
@@ -21,6 +20,10 @@ import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTE
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+
+const GAME_TITLE = 'Misteri Ruang Lab Fisika';
+const GAME_VERSION = '1.0.0';
+console.log(`${GAME_TITLE} v${GAME_VERSION} — menyerahkan game/ dan screenshots/ ke ${out}`);
 
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });
