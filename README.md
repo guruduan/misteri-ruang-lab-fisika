@@ -1,3 +1,9 @@
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/guruduan/misteri-ruang-lab-fisika/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/guruduan/misteri-ruang-lab-fisika/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+
+Entri untuk [bounty "Make the best point and click game" di make.fun](https://make.fun/bounty/best-point-and-click-game-20261206-2000) — $100 dalam USDC.
+
 # Misteri Ruang Lab Fisika
 
 Sebuah game point-and-click orisinal berbahasa Indonesia: Raka, murid SMA, harus
